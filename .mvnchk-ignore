@@ -1,5 +1,5 @@
 # Based on "org.apache.maven:maven-core"
-org.apache.maven.resolver:maven-resolver-supplier
+org.apache.maven.resolver:maven-resolver-supplier-mvn3
 
 # Based on "org.kohsuke:github-api"
 com.infradna.tool:bridge-method-annotation

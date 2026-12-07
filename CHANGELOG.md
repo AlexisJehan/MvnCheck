@@ -3,8 +3,14 @@
 ## 2.5.0 (unreleased)
 
 ### Notes
-- Update the `gradle-tooling-api` dependency to `9.8.2`
-- Update the `jansi` dependency to `4.4.8`
+- Update the `maven-core` dependency to `3.10.2`
+- Update the `maven-resolver-supplier-mvn3` dependency to `2.0.26`
+- Update the `gradle-tooling-api` dependency to `9.9.3`
+- Update the `jansi` dependency to `4.7.1`
+- Update `mockito-core` and `mockito-junit-jupiter` dependencies to `5.25.0`
+- Update `maven-surefire-plugin` and `maven-failsafe-plugin` plugins to `3.6.1`
+- Update the `jacoco-maven-plugin` plugin to `0.8.16`
+- Update `pmd-core` and `pmd-java` dependencies to `7.30.0`
 
 ## [2.4.1](https://github.com/AlexisJehan/MvnCheck/releases/tag/v2.4.1) (2026-10-08)
 

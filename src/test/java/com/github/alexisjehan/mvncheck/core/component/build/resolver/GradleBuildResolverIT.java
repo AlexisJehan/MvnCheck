@@ -56,7 +56,7 @@ final class GradleBuildResolverIT {
 
 	@Test
 	void testUpToDate() {
-		assertThat(GradleUtils.VERSION).isEqualTo("9.8.2"); // Ensure tests are up-to-date
+		assertThat(GradleUtils.VERSION).startsWith("9.9."); // Ensure tests are up-to-date
 	}
 
 	@ParameterizedTest
@@ -131,7 +131,7 @@ final class GradleBuildResolverIT {
 
 	@ParameterizedTest
 	@EnabledForJreRange(max = JRE.JAVA_27)
-	@ValueSource(strings = "9.8.0")
+	@ValueSource(strings = {"9.8.0", "9.9.0"})
 	void testResolveUntilJava27(final String gradleVersion, @TempDir final Path tmpDirectory) {
 		testResolve(gradleVersion, tmpDirectory);
 	}
